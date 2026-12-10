@@ -60,7 +60,7 @@ Three linked tables are created automatically on the first run:
 
 ## Screenshot
 
-[Add a screenshot of the console menu here]
+[Console menu](console-menu.png)
 
 ## Author
 
